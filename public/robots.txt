@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drphormulabrasil.com.br/sitemap.xml
-Host: drphormulabrasil.com.br
-
+Sitemap: https://drformulamanipulacao.com.br/sitemap.xml
+Host: drformulamanipulacao.com.br

@@ -1,12 +1,13 @@
-const siteUrl = "https://drphormulabrasil.com.br";
+const siteUrl = "https://drformulamanipulacao.com.br";
 
 export const seoConfig = {
-  title: "Dr.Phormula | Saúde na medida exata",
+  title: "Dr.Phormula | Farmácia de Manipulação em Aracaju",
   titleTemplate: "%s | Dr.Phormula",
   description:
-    "Farmácia de manipulação com fórmulas personalizadas, rigor farmacêutico, tecnologia, atendimento humanizado e orçamento online para pacientes e prescritores.",
+    "Farmácia de manipulação em Aracaju com fórmulas personalizadas, rigor farmacêutico e atendimento humanizado. Envie sua receita online e solicite orçamento.",
   keywords: [
     "farmácia de manipulação",
+    "farmácia de manipulação em Aracaju",
     "fórmulas manipuladas",
     "medicamentos personalizados",
     "orçamento de fórmula manipulada",
@@ -27,7 +28,7 @@ export const seoConfig = {
   openGraph: {
     title: "Dr.Phormula | Saúde na medida exata",
     description:
-      "Fórmulas manipuladas com segurança, precisão, qualidade e atendimento humanizado. Envie sua receita e solicite seu orçamento online.",
+      "Fórmulas manipuladas em Aracaju com rigor farmacêutico, atendimento humanizado e orçamento online. Envie sua receita.",
     url: siteUrl,
     siteName: "Dr.Phormula",
     type: "website",
