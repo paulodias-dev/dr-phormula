@@ -129,7 +129,7 @@ export default function PrescriptionForm() {
                     Enviar outra receita
                   </Button>
                   <a
-                    href={`https://wa.me/557930000000?text=Olá, enviei minha receita pelo site em nome de ${encodeURIComponent(
+                    href={`https://wa.me/5579999540777?text=Olá, enviei minha receita pelo site em nome de ${encodeURIComponent(
                       formData.fullName
                     )} e gostaria de acompanhar meu orçamento.`}
                     target="_blank"

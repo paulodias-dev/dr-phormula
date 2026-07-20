@@ -79,7 +79,7 @@ export default function Header() {
 
         <div className="hidden lg:flex items-center gap-3">
           <a
-            href="https://wa.me/557930000000?text=Olá, Dr.Phormula! Gostaria de solicitar um orçamento."
+            href="https://wa.me/5579999540777?text=Olá, Dr.Phormula! Gostaria de solicitar um orçamento."
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -120,7 +120,7 @@ export default function Header() {
 
           <div className="pt-4 border-t border-outline-variant/10 flex flex-col gap-3">
             <a
-              href="https://wa.me/557930000000?text=Olá, Dr.Phormula! Gostaria de solicitar um orçamento."
+              href="https://wa.me/5579999540777?text=Olá, Dr.Phormula! Gostaria de solicitar um orçamento."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full"

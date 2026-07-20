@@ -67,7 +67,7 @@ export default function Footer() {
           </p>
           <div className="flex gap-3">
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/drphormula.manipulacao/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all"
@@ -76,7 +76,7 @@ export default function Footer() {
               <InstagramIcon className="w-5 h-5" />
             </a>
             <a
-              href="https://wa.me/557930000000?text=Olá, Dr.Phormula! Gostaria de solicitar um orçamento."
+              href="https://wa.me/5579999540777?text=Olá, Dr.Phormula! Gostaria de solicitar um orçamento."
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center hover:bg-emerald-500 hover:text-white transition-all"
@@ -155,7 +155,7 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Phone className="w-5 h-5 text-primary-container shrink-0" />
-              <span className="text-white/85 font-light">(79) 3000-0000</span>
+              <span className="text-white/85 font-light">(79) 9 9954-0777</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail className="w-5 h-5 text-primary-container shrink-0" />
@@ -195,11 +195,22 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/90 relative z-10 text-left">
+      <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/90 relative z-10 text-center md:text-left">
         <p>© 2026 Dr.Phormula. Saúde na medida exata. Todos os direitos reservados.</p>
-        <div className="flex gap-6">
+        <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
           <a href="#" className="hover:text-white transition-colors">Política de Privacidade</a>
           <a href="#" className="hover:text-white transition-colors">Termos de Uso</a>
+          <span className="text-white/70">
+            Desenvolvido por{" "}
+            <a
+              href="https://fluxosistemas.com.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white/90 hover:text-white transition-colors"
+            >
+              Fluxo Sistemas
+            </a>
+          </span>
         </div>
       </div>
     </footer>
