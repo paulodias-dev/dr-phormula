@@ -107,6 +107,7 @@ export default function SEO({
     upsertMeta("property", "og:site_name", seoConfig.openGraph.siteName);
     upsertMeta("property", "og:locale", seoConfig.openGraph.locale);
     upsertMeta("property", "og:image", resolvedImage);
+    upsertMeta("property", "og:image:url", resolvedImage);
     upsertMeta("property", "og:image:secure_url", resolvedImage);
     upsertMeta("property", "og:image:width", String(imageWidth ?? defaultImage.width));
     upsertMeta("property", "og:image:height", String(imageHeight ?? defaultImage.height));
