@@ -12,6 +12,7 @@ const __dirname = path.dirname(__filename);
 const app = express();
 const PORT = Number(process.env.PORT || 3000);
 const isProduction = process.env.NODE_ENV === "production";
+const PRESCRIPTION_UPLOAD_ENABLED = false;
 const MAX_FILE_SIZE_MB = Number(process.env.PRESCRIPTION_MAX_FILE_SIZE_MB || 10);
 const MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024;
 const JSON_LIMIT = process.env.PRESCRIPTION_JSON_LIMIT || "25mb";
@@ -71,6 +72,14 @@ function createTransporter() {
 }
 
 app.post("/api/prescriptions", async (req, res) => {
+  if (!PRESCRIPTION_UPLOAD_ENABLED) {
+    return res.status(503).json({
+      success: false,
+      message:
+        "O envio de receitas pelo site esta temporariamente indisponivel enquanto preparamos nossa estrutura para melhor atender.",
+    });
+  }
+
   const missingConfig = getMissingEmailConfig();
 
   if (missingConfig.length > 0) {

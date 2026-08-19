@@ -72,7 +72,7 @@ export default function HeroSection() {
                 leftIcon={<FileSpreadsheet className="w-5 h-5" />}
                 rightIcon={<ArrowRight className="w-5 h-5" />}
               >
-                Enviar Receita
+                Ver Aviso
               </Button>
               <Button
                 variant="outline"
@@ -80,7 +80,7 @@ export default function HeroSection() {
                 onClick={handleScrollToUpload}
                 leftIcon={<MessageSquare className="w-5 h-5" />}
               >
-                Solicitar Orçamento
+                Status da Loja
               </Button>
             </div>
 

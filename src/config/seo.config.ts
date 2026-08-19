@@ -4,14 +4,13 @@ export const seoConfig = {
   title: "Dr.Phormula | Farmácia de Manipulação em Aracaju",
   titleTemplate: "%s | Dr.Phormula",
   description:
-    "Farmácia de manipulação em Aracaju com fórmulas personalizadas, rigor farmacêutico e atendimento humanizado. Envie sua receita online e solicite orçamento.",
+    "Farmacia de manipulacao em Aracaju com formulas personalizadas, rigor farmaceutico e atendimento humanizado. Estamos preparando nossa estrutura para melhor atender.",
   keywords: [
     "farmácia de manipulação",
     "farmácia de manipulação em Aracaju",
     "fórmulas manipuladas",
     "medicamentos personalizados",
     "orçamento de fórmula manipulada",
-    "enviar receita online",
     "suplementação personalizada",
     "farmácia magistral",
     "atendimento farmacêutico",
@@ -28,7 +27,7 @@ export const seoConfig = {
   openGraph: {
     title: "Dr.Phormula | Saúde na medida exata",
     description:
-      "Fórmulas manipuladas em Aracaju com rigor farmacêutico, atendimento humanizado e orçamento online. Envie sua receita.",
+      "Farmacia de manipulacao em Aracaju com formulas personalizadas e atendimento humanizado. Loja e atendimento online temporariamente indisponiveis.",
     url: siteUrl,
     siteName: "Dr.Phormula",
     type: "website",

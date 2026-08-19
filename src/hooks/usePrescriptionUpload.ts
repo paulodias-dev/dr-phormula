@@ -1,6 +1,8 @@
 import React, { useState, ChangeEvent, FormEvent, DragEvent } from "react";
 import { PrescriptionFormData, UploadState } from "../types";
 
+const PRESCRIPTION_UPLOAD_ENABLED = false;
+
 const readFileAsBase64 = (file: File): Promise<string> => {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -113,6 +115,17 @@ export function usePrescriptionUpload() {
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
+
+    if (!PRESCRIPTION_UPLOAD_ENABLED) {
+      setUploadState({
+        loading: false,
+        success: false,
+        error:
+          "O envio de receitas pelo site esta temporariamente indisponivel enquanto preparamos nossa estrutura para melhor atender.",
+      });
+      setUploadProgress(0);
+      return;
+    }
 
     if (!formData.fullName.trim()) {
       setUploadState({
